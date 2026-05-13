@@ -1,0 +1,482 @@
+
+body {
+    font-family: 'Quicksand', sans-serif;
+}
+
+.navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-brand {
+    color: #E96A5A;
+    font-family: 'Lobster', sans-serif;
+}
+
+.navbar-light .navbar-brand {
+    font-size: 2.2em;
+}
+
+.navbar-light {
+    background-color: #F5F5F5;
+}
+
+
+.navbar-nav {
+    align-items: center;
+    font-size: 1.3em;
+    
+}
+
+.navbar-nav.ms-auto {
+    margin-left: auto !important;
+}
+
+.login {
+    background-color: #E96A5A;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    color: white;
+    border-radius: 2px 4px;
+    border: none;
+    margin-left: 10px
+    /* Navbar  */
+}
+
+/*  Home Page Section  */
+.home-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F5F5F5;
+    height: 80vh;
+    padding: 0 20px;
+}
+
+.home-page-text {
+    text-align: left;
+    margin-right: 20px;
+    flex: 1; 
+    max-width: 500px;
+}
+
+.home-page h1 {
+    font-family: 'Quicksand', sans-serif;
+    color: #000000;
+    font-size: 2.8em;
+    letter-spacing: 0.5px;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.home-page p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    width: 100%;
+    font-weight: 400;
+    margin: 0;
+    color: #4a4a4a;
+}
+
+.home-page-img img {
+    height: 500px;
+    width: auto;
+    padding: 45px;
+    margin: auto;
+    border: none;
+    border-radius: 20px;
+    
+}
+
+.home-page-text .button {
+    margin-top: 30px;
+}
+
+.home-page-text button {
+    background-color: #E96A5A;
+    padding: 12px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.2em;
+    color: white;
+    border-radius: 10px 60px 30px;
+    border: none;
+}
+.fa-shopping-cart{
+    color:#E34123;
+    font-size: 26px;
+    cursor: pointer;
+}
+.highlight-text1 {
+    font-size: 1.7em;
+    color: #E34123;
+    font-family: 'Lobster', sans-serif;
+}
+
+/* Delivery Promise Section  */
+.delivery-promise-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.delivery-promise-content h1 {
+    color: #bf1257;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+.delivery-promise {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap; 
+}
+
+.promise-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 200px; 
+    min-width: 150px;
+}
+
+.promise-item img {
+    width: 200px;
+    height: auto;
+}
+
+.promise-item h3 {
+    font-size: 1.3rem;
+    margin-top: 10px;
+}
+
+/* ================== Delivery Offer Section ================== */
+.delivery-offer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    padding: 0 25px;
+    gap: 25px;
+    background-color: #d9cdbb;
+}
+
+.delivery-offer img {
+    height: auto;
+    width: 100%; /* Prevents image from overflowing on smaller screens */
+    object-fit: contain;
+}
+
+.offer-text {
+    text-align: left;
+    flex: 1;
+    padding: 25px;
+}
+
+.offer-text h2 {
+    font-family: 'Lobster', sans-serif;
+    color: firebrick;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.text-percent {
+    font-size: 2em;
+    color: #973A1B;
+    font-weight: bold;
+}
+
+.offer-text h4 {
+    font-size: 1.7em;
+    line-height: 1.5;
+    background-color: rgb(248, 247, 247);
+    width: 300px;
+    height: 80px;
+    padding: 12px;
+}
+
+.offer {
+    background-color: #b93d13;
+    border: none;
+    width: 100px;
+    height: 50px;
+    font-size: 15px;
+    color: white;
+    line-height: 1.7;
+}
+
+.image-container img {
+    width: 100%;
+    height: 250px; 
+    object-fit: contain;
+}
+
+/* ================== New Arrival Section ================== */
+.menu-content {
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(226, 221, 221);
+}
+
+.menu-content h1 {
+    color: rgb(106, 26, 26);
+    font-size: 2.1em;
+    font-weight: bold;
+}
+
+.menu-item {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+
+.item-img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 200px; 
+    min-width: 150px;
+}
+
+.item-img img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover; 
+}
+
+.item-img h3 {
+    font-size: 1.5em;
+    margin-top: 15px;
+}
+
+.menu-btn{
+    border: none;
+    width: 100px;
+    border-radius: 5px 10px 7px;
+    background-color: #ff84b5;
+    color: white;
+    font-weight: bold;
+}
+/* ================== Media Queries ================== */
+
+@media screen and (max-width: 786px) {
+    /* Home Page */
+    .home-page {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+    }
+    .home-page-text {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .home-page-img {
+        width: 100%;
+        text-align: center;
+    }
+    .home-page-img img {
+        height: 300px;
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    .home-page-text h1 {
+        font-size: 2em;
+    }
+    .home-page-text p {
+        font-size: 1em;
+    }
+
+    /* Delivery Promise */
+    .promise-item img {
+        width: 100px;
+    }
+    .promise-item h3 {
+        font-size: 1.1rem;
+    }
+
+    /* Delivery Offer */
+    .delivery-offer {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+    }
+    .offer-text {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .delivery-offer img {
+        width: 100px;
+        height: auto;
+    }
+    .offer-text h4 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* New Arrival */
+    .new-arrival {
+        flex-direction: row;
+        align-items: center;
+    }
+    .item-img {
+        width: 100%;
+    }
+    .item-img img {
+        width: 100px;
+        
+    }
+    .item-img h3 {
+        font-size: 1.2em;
+    }
+}
+
+ .new-add-image {
+      height: auto;
+      width: 100%;
+      object-fit: contain;
+      
+    }
+    .new-item-image img{
+      width: 200px;
+      height: auto;
+     
+    }
+   
+ 
+    .promotion-section {
+    display: flex;
+    align-items: center;
+    gap: 25px; 
+    background-color: #f0f0f0; 
+    padding: 15px 20px; 
+    border-radius: 8px; 
+}
+
+
+.new-add-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+   
+    height: 300px; 
+    padding: 0 25px; 
+    gap: 50px; 
+    
+    background-color: transparent; 
+}
+
+  .new-item-text{
+    text-align: left;
+    
+    padding: 45px;
+  }
+
+  .new-item-text h2{
+    font-family: 'Lobster', sans-serif;
+    color:rgb(209, 21, 99);
+  }
+
+  .new-item-text h4{
+    color: rgb(227, 83, 30);
+    background-color: white;
+    height: 55px;
+   line-height: 1.7;
+   padding: 10px;
+   font-size: 1.2em;
+   font-weight: bold;
+  }
+
+  .combo-item-text h4{
+      color: rgb(227, 83, 30);
+    background-color: white;
+    height: 55px;
+   line-height: 1.7;
+   padding: 10px;
+   font-size: 1.2em;
+   font-weight: bold;
+  }
+  .combo-image img{
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .combo-item-text h2{
+    color: rgb(232, 84, 205);
+    font-family: 'Lobster',sans-serif;
+  }
+.macaron-promo,
+.combo-promo { 
+    width: 550px;
+    height: 200px;
+    
+    flex-shrink: 0; 
+}
+  .new-item-text, 
+.combo-item-text {
+    text-align: left;
+  
+    padding: 0; 
+    flex-shrink: 0;
+}
+  .new-add{
+    width: 100px;
+    height: 40px;
+    background-color: rgb(255, 124, 181);
+    color: white;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+  }
+  .combo-btn{
+    border: none;
+    width: 100px;
+    height: 40px;
+    background-color: rgb(226, 105, 125);
+    font-size: 15px;
+    color: white;
+    cursor: pointer;
+  }
+
+  @media screen and (max-width:700px) {
+    .new-add-content{
+            flex-direction: column;
+            height: auto;
+            gap: 30px;
+            padding: 20px 10px;
+        }
+    .macaron-promo, .combo-promo{
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap:15px;
+    }   
+    .new-item-text, .combo-item-text{
+        text-align:center;
+    }
+    .new-item-image img, .combo-image img{
+        width: 100%;
+        max-width: 180px;
+        height: auto;
+    }
+    .new-item-text h4, .combo-item-text h4{
+        margin-left: auto;
+        margin-right: auto;
+        width:300px;
+    }
+  }
+
+
+  .content-item {
+    padding: 20px;
+    text-align: center;
+    background-color: whitesmoke;}
