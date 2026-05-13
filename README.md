@@ -2,7 +2,7 @@
 
 ## Project Description
 
-Add your project description here. Explain what this project does, its features, and how to use it.
+BakeDiary is a frontend landing page for bakery business. By Building this I am focusing on frontend development clean, and neat UI,UX part .
 
 ## Getting Started
 
